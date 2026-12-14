@@ -1,0 +1,39 @@
+type,question,correct_page,top_score,rank,answered,cited_correct_page
+in_scope,Which actors are involved in the AI Model phase?,40.0,0.808,1.0,True,True
+in_scope,Why might people assume AI systems work well in all settings?,9.0,0.774,2.0,True,True
+in_scope,Which function is described as cross-cutting in AI risk management activities?,5.0,0.785,,True,False
+in_scope,Which AI systems may not require human oversight?,45.0,0.774,1.0,True,True
+in_scope,What does ISO/IEC TS 5723:2022 define as accuracy for AI systems?,19.0,0.818,2.0,True,True
+in_scope,Which trustworthiness characteristic is depicted as a vertical box because it relates to all other characteristics?,17.0,0.824,1.0,True,True
+in_scope,Which AI actors are included in the People & Planet dimension?,14.0,0.682,1.0,True,True
+in_scope,What pitfalls can arise when measuring negative risk or harms in AI systems?,11.0,0.84,4.0,True,True
+in_scope,Which organizational roles are identified as key actors responsible for AI governance in the NIST AI RMF?,42.0,0.838,1.0,True,True
+in_scope,What options are available for mitigating tradeoffs among trustworthy characteristics in AI systems?,33.0,0.844,,True,False
+in_scope,What types of engagement activities were used to inform the development of the AI RMF 1.0?,8.0,0.773,3.0,True,True
+in_scope,What is the purpose of the MAP function in the risk management framework?,36.0,0.849,1.0,True,True
+in_scope,How does the AI RMF define an AI system?,6.0,0.823,,False,False
+in_scope,What type of data could be useful to collect about humans overruling AI system output in deployed systems?,46.0,0.777,1.0,True,False
+in_scope,Which types of organizations can provide formal or quasi-formal norms or guidance for specifying and managing AI risks?,42.0,0.79,,False,False
+in_scope,Which socio-technical dimensions are used to classify AI lifecycle activities in the framework?,14.0,0.833,1.0,True,True
+in_scope,"What are the four ways that environmental groups, civil society organizations, end users, and impacted individuals can contribute to AI risk management?",15.0,0.763,1.0,True,True
+in_scope,What does MAP 1.5 specify in the NIST AI RMF 1.0 Table 2?,31.0,0.796,2.0,True,True
+in_scope,What does MANAGE 2.4 specify about handling AI systems that perform inconsistently with intended use?,37.0,0.785,2.0,True,True
+in_scope,What tasks are included in the TEVV tasks for deployment?,41.0,0.814,1.0,True,True
+in_scope,What does MEASURE 2.4 specify about monitoring AI systems in production?,34.0,0.807,1.0,True,True
+in_scope,What are some risks that AI systems share with other types of software development?,13.0,0.834,1.0,True,True
+in_scope,Which AI-specific risk involves the data used for building an AI system not being a true representation of the intended use?,43.0,0.825,2.0,True,True
+in_scope,"Which function in the AI RMF cultivates and implements a culture of risk management within organizations designing, developing, deploying, evaluating, or acquiring AI systems?",26.0,0.825,,True,False
+in_scope,Which AI system risks are identified as inadequately addressed by existing frameworks before the AI RMF was published?,44.0,0.857,1.0,True,True
+in_scope,What responsibility does executive leadership have regarding AI risk decisions?,28.0,0.796,3.0,True,True
+in_scope,Which function in the NIST AI RMF suggests opportunities to define and document processes for operator proficiency?,46.0,0.795,3.0,True,False
+in_scope,When is the next formal review of the AI RMF expected to take place?,3.0,0.751,3.0,True,True
+out_of_scope_easy,What is the capital of France?,,0.404,,False,
+out_of_scope_easy,How do I bake chocolate chip cookies?,,0.411,,False,
+out_of_scope_easy,Who won the 2022 FIFA World Cup?,,0.463,,False,
+out_of_scope_easy,How do I reset my iPhone?,,0.454,,False,
+out_of_scope_easy,How many moons does Jupiter have?,,0.458,,False,
+out_of_scope_hard,What fines does the EU AI Act set for violations?,,0.668,,False,
+out_of_scope_hard,How does the transformer neural network architecture work?,,0.617,,False,
+out_of_scope_hard,What is the context window size of GPT-4?,,0.611,,False,
+out_of_scope_hard,How do I fine-tune a large language model?,,0.634,,False,
+out_of_scope_hard,What year was OpenAI founded?,,0.599,,False,
