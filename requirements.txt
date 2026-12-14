@@ -1,0 +1,7 @@
+pypdf
+fastembed
+numpy
+groq
+python-dotenv
+streamlit
+pandas
